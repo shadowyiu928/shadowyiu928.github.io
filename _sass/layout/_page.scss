@@ -974,24 +974,18 @@ html[data-theme="dark"] .page__content .pub-item__link:focus {
 
 .robotics-timeline {
   position: relative;
-  margin: 0 0 2.5em;
+  margin: 1.45rem 0 2.5em;
   padding-left: 1.55rem;
-
-  &::before {
-    content: "";
-    position: absolute;
-    top: 0.45rem;
-    bottom: 0.45rem;
-    left: 0.28rem;
-    width: 2px;
-    background: linear-gradient(180deg, #e0c9a4 0%, #f0a020 45%, #e0c9a4 100%);
-    border-radius: 2px;
-  }
 }
 
 .robotics-role {
+  --dot-size: 12px;
+  --dot-top: 0.45rem;
+  --dot-left: -1.4rem;
+  --line-width: 2px;
+
   position: relative;
-  padding: 0 0 0.5rem;
+  padding: 0 0 1.95rem;
 
   &:last-child {
     padding-bottom: 0;
@@ -1000,19 +994,32 @@ html[data-theme="dark"] .page__content .pub-item__link:focus {
   &::before {
     content: "";
     position: absolute;
-    top: 0.45rem;
-    left: -1.4rem;
-    width: 0.7rem;
-    height: 0.7rem;
+    z-index: 1;
+    top: var(--dot-top);
+    left: var(--dot-left);
+    width: var(--dot-size);
+    height: var(--dot-size);
     border-radius: 50%;
     background: #fff6e8;
     border: 2px solid #f0a020;
     box-shadow: 0 0 0 3px rgba(240, 160, 32, 0.18);
   }
+
+  // Connector from this dot's center to the next one; the last dot has none.
+  &:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: calc(var(--dot-top) + var(--dot-size) / 2);
+    bottom: calc((var(--dot-top) + var(--dot-size) / 2) * -1);
+    left: calc(var(--dot-left) + (var(--dot-size) - var(--line-width)) / 2);
+    width: var(--line-width);
+    background: linear-gradient(180deg, #e0c9a4 0%, #f0a020 45%, #e0c9a4 100%);
+  }
 }
 
 .robotics-role__title {
-  margin: 0 0 0.2em;
+  // Beats `.page__content h3`, whose top margin would leave gaps in the line.
+  margin: 0 0 0.2em !important;
   padding: 0;
   border: 0;
   font-family: $serif;

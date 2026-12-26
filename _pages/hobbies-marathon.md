@@ -21,6 +21,24 @@ When I'm not running, swimming, or cycling, I also enjoy playing badminton🏸, 
 
   <article class="music-role">
     <div class="music-role__body">
+      <h3 class="music-role__org">Singapore International Marathon 2026</h3>
+      <p class="music-role__dates">5 Dec 2026 · Half Marathon · Personal Worst (PW)</p>
+      <ul class="music-role__roles">
+        <li>Finish time: 2:12:32</li>
+      </ul>
+    </div>
+    <div class="music-role__media music-carousel" data-interval-min="2500" data-interval-max="6000">
+      <div class="music-carousel__track">
+        <div class="music-carousel__slide is-active">
+          <img src="{{ '/images/marathon/20261205-sgim/20261205-sgim-1.jpg' | relative_url }}" alt="SGIM 2026 photo 1" style="object-position: 100% 50%;" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+      </div>
+      <div class="music-carousel__dots" aria-label="Photo navigation"></div>
+    </div>
+  </article>
+
+  <article class="music-role">
+    <div class="music-role__body">
       <h3 class="music-role__org">Standard Chartered Hong Kong Marathon 2026</h3>
       <p class="music-role__dates">18 Jan 2026 · My First Full Marathon · Personal Best</p>
       <ul class="music-role__roles">

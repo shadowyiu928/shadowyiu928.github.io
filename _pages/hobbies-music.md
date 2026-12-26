@@ -22,7 +22,25 @@ Outside of academic research, I am also an enthusiastic musician🎶, actively i
     <div class="music-role__media music-carousel" data-interval-min="2500" data-interval-max="6000">
       <div class="music-carousel__track">
         <div class="music-carousel__slide is-active">
-          <img src="{{ '/images/music/ntuchoir/ntuchoir-1.jpg' | relative_url }}" alt="Nanyang Technological University CAC Choir photo" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-2.jpg' | relative_url }}" alt="NTU CAC Choir Christmas performance, conducting up close" style="object-position: 50% 32%;" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-3.jpg' | relative_url }}" alt="Conducting the NTU CAC Choir, seen from above" style="object-position: 50% 36%;" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-4.jpg' | relative_url }}" alt="NTU CAC Choir group photo by the Christmas tree at Thomson Plaza" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-5.jpg' | relative_url }}" alt="NTU CAC Choir singing Christmas carols at Thomson Plaza" style="object-position: 40% 50%;" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-6.jpg' | relative_url }}" alt="Conducting the NTU CAC Choir at the Capitol Singapore Singing Tree" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-7.jpg' | relative_url }}" alt="NTU CAC Choir group photo in Santa hats and reindeer antlers" style="object-position: 50% 34%;" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
+        </div>
+        <div class="music-carousel__slide">
+          <img src="{{ '/images/music/ntuchoir/ntuchoir-8.jpg' | relative_url }}" alt="NTU CAC Choir singing in the Capitol Singapore Singing Tree" loading="eager" onerror="this.closest('.music-carousel__slide').classList.add('is-missing');">
         </div>
       </div>
       <div class="music-carousel__dots" aria-label="Photo navigation"></div>
